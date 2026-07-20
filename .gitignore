@@ -22,8 +22,6 @@ build/
 tmdb_5000_credits.csv
 tmdb_5000_movies.csv
 
-# Large model files (use Git LFS or cloud storage for these)
-similarity.pkl
 
 # IDE
 .vscode/
