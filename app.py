@@ -191,7 +191,7 @@ def check_api_connectivity():
     """Quick check if TMDB API is reachable."""
     try:
         r = requests.get(
-            "https://api.themoviedb.org/3/movie/550?api_key=818848b19727f250e69158f53207974f",
+            "https://api.themoviedb.org/3/movie/550?api_key=580b78ada0ccf69e8e17e8336fc658db",
             timeout=1.5
         )
         return r.status_code == 200
@@ -207,7 +207,7 @@ def fetch_poster(movie_id):
         return None
     try:
         response = requests.get(
-            "https://api.themoviedb.org/3/movie/{}?api_key=818848b19727f250e69158f53207974f".format(movie_id),
+            "https://api.themoviedb.org/3/movie/{}?api_key=580b78ada0ccf69e8e17e8336fc658db".format(movie_id),
             timeout=2
         )
         data = response.json()
